@@ -1,1 +1,30 @@
-Welcome to the FacebookGraphSearch wiki!
+This is the entry page to my Facebook Graph Search wiki. This is a place where all the information on how to search things on Facebook professionally should come together. 
+
+To get into the subject, please read the following chapters: 
+
+* **What is Facebook Graph Search, anyway?**
+* **The basic grammar of search on Facebook**
+* **Things you can do with it - some basic examples**
+
+## Reference ##
+
+This is supposed to work as a lookup table for URL-based graph searches.
+
+* **Looking for people**
+* **Looking for places**
+* **Looking for dates**
+* **Looking for groups**
+* **Looking for events**
+
+### Research ###
+
+* Unsolved questions
+
+## Training Ground ##
+
+* List of unsolved challenges
+* List of solved challenges
+
+
+
+
