@@ -11,7 +11,7 @@ To get into the subject, please read the following chapters:
 This is supposed to work as a lookup table for URL-based graph searches.
 
 * **Looking for people**
-* **Looking for places**
+* **[Looking for places](places.md)**
 * **Looking for dates**
 * **Looking for groups**
 * **Looking for events**
