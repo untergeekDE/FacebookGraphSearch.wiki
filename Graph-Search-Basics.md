@@ -18,6 +18,6 @@ Incredible, isn't it? If you exploited this for search, this should turn up much
 
 ## Filtering along the graph's edges ##
 
-In 2013 (a.k.a. teh eigth Year of Our Gracious Lord Mark), Facebook rolled out a search that 
+In 2013 (a.k.a. teh eigth Year of Our Gracious Lord Mark), Facebook [rolled out a search](https://www.facebook.com/notes/facebook-engineering/under-the-hood-building-graph-search-beta/10151240856103920) that promised to find relevant information by selecting graph relations. The search engine, named "Unicorn", 
 
 It was no use: 
