@@ -11,5 +11,5 @@ _Example: _ `https://www.facebook.com/places/Sachen-die-du-in-Munchen-unternehme
 It is not easy to find Munich on Facebook. Try these: 
 
 * Looking for "München" in the search bar, and then clicking on places, won't work.
-* Looking for the str "Munich" in a "places-named" search does not work well. 
+* [Looking for the str "Munich" in a "places-named" search does not work well](https://www.facebook.com/search/str/munich/places-named/). 
 * Looking for the keyword works - but the edge name is "places_keyword" (rather than places-keyword).
