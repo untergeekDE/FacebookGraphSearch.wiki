@@ -12,4 +12,4 @@ It is not easy to find Munich on Facebook. Try these:
 
 * Looking for "München" in the search bar, and then clicking on places, won't work.
 * [Looking for the str "Munich" in a "places-named" search does not work well](https://www.facebook.com/search/str/munich/places-named/). 
-* Looking for the keyword works - but the edge name is "places_keyword" (rather than places-keyword).
+* Looking for the keyword works - but for some reason, [you have to use the selector "keyword_places"](https://www.facebook.com/search/str/munich/keywords_places/). 
