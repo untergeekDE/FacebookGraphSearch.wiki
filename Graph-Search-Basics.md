@@ -18,6 +18,20 @@ Incredible, isn't it? If you exploited this for search, this should turn up much
 
 ## Filtering along the graph's edges ##
 
-In 2013 (a.k.a. teh eigth Year of Our Gracious Lord Mark), Facebook [rolled out a search](https://www.facebook.com/notes/facebook-engineering/under-the-hood-building-graph-search-beta/10151240856103920) that promised to find relevant information by selecting graph relations. The search engine, named "Unicorn", 
+In 2013 (a.k.a. teh eigth Year of Our Gracious Lord Mark), Facebook [rolled out a search](https://www.facebook.com/notes/facebook-engineering/under-the-hood-building-graph-search-beta/10151240856103920) that promised to find relevant information by selecting graph relations, and still live up to the scale of a planet-sized social network. The search engine, named "Unicorn", did just that: It found relations by comparing the relations, called "edges", of the objects, called "nodes", in the Facebook graph, calculated proximities. 
 
-It was no use: 
+After collecting all those relational results, Unicorn filtered out the results the inquirer was not allowed to see due to privacy settings for this content. And on top of this, the Facebook engineers built a natural language parser so that users were allowed to query by typing simple command sentences like "women below 30 that live in Boston", or "friends of friends who like NASA". 
+
+It was a desaster. 
+
+Graph Search garnered lots of bad press emphasizing that it was, among other things, a stalking tool, and a means for sexual predators to filter out their victims. Moreover, it seems not to have caught on - it was a solution for a problem nobody had had. 
+
+In any case, when Facebook overhauled its machine interface for querying the graph relations, the API, the user interface for accessing Graph Search was scrapped. Most of the natural language queries stopped working. 
+
+## Sleeping beauty ##
+
+But the Unicorn is still there, sleeping beneath the surface. It is listening to commands transmitted via the browser's address bar - specially crafted URLs call the search engine to action. And although it is far behind the original idea of what a graph search engine could do, and terribly unstable, as Facebook keeps moving and shutting down parts of the old graph engine, it is still extremely powerful. 
+
+## Read on: ##
+
+[An Overview of the Graph Search grammar](grammar.md)
