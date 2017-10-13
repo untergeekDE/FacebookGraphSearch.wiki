@@ -3,7 +3,7 @@ This is the entry page to my Facebook Graph Search wiki. This is a place where a
 To get into the subject, please read the following chapters: 
 
 * **[What is Facebook Graph Search, anyway?](graph-search-basics.md)**
-* **The basic grammar of search on Facebook**
+* **[The basic grammar of search on Facebook](grammar.md)**
 * **Things you can do with it - some basic examples**
 
 ## Reference ##
