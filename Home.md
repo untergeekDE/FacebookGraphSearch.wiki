@@ -19,6 +19,7 @@ To get into the subject, please read the following chapters:
 * **[What is Facebook Graph Search, anyway?](graph-search-basics.md)**
 * **[The basic grammar of search on Facebook](The-basic-Graph-Search-grammar)**
 * **[Things you can do with it - some basic examples](examples.md)**
+* **[FAQ: Why doesn't this work?](FAQ-and-troubleshooting)**
 
 ## Reference ##
 
