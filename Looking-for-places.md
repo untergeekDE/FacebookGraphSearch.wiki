@@ -9,6 +9,7 @@ _Example: _ `https://www.facebook.com/places/Sachen-die-du-in-Munchen-unternehme
 As of 2017, you can no longer search for countries. 
 
 Hint by research trainer and Graph Search specialist [Henk van Ess](https://twitter.com/henkvaness): 
+
 ``Find the biggest place of each country. For Montenegro it's the capital, which is 109429795749542. For Belgium it's Brussels, which is 108429795855423. Now replace the countries in the formula with the cities, as shown here https://www.facebook.com/…/1084…/residents/present/intersect and your are fine.
 
 ## The Ugly ## 
