@@ -8,7 +8,7 @@ This Github project consists of
 * a folder containing challenges, i.e. little search tasks ordered by difficulty
 * a folder containing unsolved questions concerning graph search
 
-This is an expanding cache of information. As always with Github, you can download everything, modify it, and push your changes to the repository so I can merge them. Everything is stored in Markup Language files (file extension .md), text files with simple formatting. You can open them with any text editor like Windows' Notepad, even if it cannot display the formatting. [A Markup Language cheat sheet can be found here].  
+This is an expanding cache of information. As always with Github, you can download everything, modify it, and push your changes to the repository so I can merge them. Everything is stored in Markdown Language files (file extension .md), text files with simple formatting. You can open them with any text editor like Windows' Notepad, even if it cannot display the formatting. [If you have no idea what that means: don't panic, it's extremely simple. A Markdown Language cheat sheet can be found here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).  
 
 Information on sources and stuff can be found in the [README.md](../blob/master/README.md) file. 
 
