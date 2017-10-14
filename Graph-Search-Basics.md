@@ -2,7 +2,7 @@ Searching on Facebook has always been notoriously bad.
 
 It has never been like Google, and it possibly never will be. Google takes at a look at your search terms, looks up every page containing them, and tries to order them by relevance, measured (amongst other things) in links. Facebook tries to find information somehow connected to you, which leads to the infuriating effect that sometimes, you cannot find things and people that you would like to connect to in the first place - they seem to be invisible, even if you know they exist. 
 
-Facebook is a patronising bastard - if it thinks the information is irrelevant to you, it may hide it from you. In terms of search, you may perceive this as a bug - but it is actually a feature, once you have realized that Facebook is not looking for keywords like Google - it is looking for relations. 
+Facebook is a patronising bastard - if it thinks the information is irrelevant to you, it may hide it from you. In terms of search, you may perceive this as a bug - but it is actually a feature, once you have realized that *Facebook is not looking for keywords like Google - it is looking for relations*. 
 
 ## Objects, relations, distances ##
 
