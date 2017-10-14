@@ -27,6 +27,7 @@ This is supposed to work as a lookup table for URL-based graph searches.
 
 * **[Looking for people](Looking-for-people)**
 * **[Looking for places](Looking-for-places)**
+* **[Looking for posts](Looking-for-posts)**
 * **[Looking for dates](Looking-for-dates)**
 * **[Looking for groups](Looking-for-groups)**
 * **[Looking for events](Looking-for-events)**
