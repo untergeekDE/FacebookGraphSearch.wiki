@@ -34,4 +34,4 @@ But the Unicorn is still there, sleeping beneath the surface. It is listening to
 
 ## Read on: ##
 
-[An Overview of the Graph Search grammar](grammar.md)
+[An Overview of the Graph Search grammar](The-basic-Graph-Search-grammar)
