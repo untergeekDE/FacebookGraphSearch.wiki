@@ -12,8 +12,8 @@ If you found a bug, [please tell me](https://www.eggers-elektronik.de/99_kontakt
 
 If you select users by name, i.e. with the /str/*STRING* identifier, and intersect it with another search, you might get strange results. One example: the following queries should be identical, once selecting a profile by name, once by ID - but they are not. (I picked the user for her unique name btw.) Strange. 
 
-* (https://facebook.com/str/stefanie%20faltus/users-named/photos-by)
-* (facebook.com/100000395587015/photos-by)
+* https://facebook.com/str/stefanie%20faltus/users-named/photos-by  vs.
+* https://facebook.com/100000395587015/photos-by
 
 ## It doesn't work on mobile. ##
 
@@ -23,7 +23,9 @@ When Graph Search was still a thing for Facebook - up to 2015 - it did not even 
 
 ## It is easy to mix object types and confuse the engine. ##
 
-Graph Search is very sensitive to the types of data it lists - the most common (human) error is a data mismatch 
+Graph Search is very sensitive to the types of data it lists - the most common (human) error is a data mismatch, for example by trying to intersect a number of events with a date and forgetting to tell Unicorn that the dates are meant to select an event, i.e. writing ["/search/str/beerfest/events-named/this-month/date/intersect"](https://www.facebook.com/search/str/beerfest/events-named/this-month/date/events/intersect) rather than ["/search/str/beerfest/events-named/this-month/date**/events/**intersect/"](https://www.facebook.com/search/str/beerfest/events-named/this-month/date/events/intersect). Or writing "events" with a /str query instead of "events-named". Or forgetting it altogether. 
+
+If you are stuck, and Graph Search keeps returning "Sorry, we couldn't understand this search", try moving things around. It takes some trial and error to get where you want. If you are getting the white "Sorry, something went wrong" screen, it means you are on the right track - usually something like "events" instead of "events-named". 
 
 ## It does sometimes need to be switched to "English (US)". ##
 
