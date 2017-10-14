@@ -18,7 +18,7 @@ Incredible, isn't it? If you exploited this for search, this should turn up much
 
 ## Filtering along the graph's edges ##
 
-In 2013 (a.k.a. teh eigth Year of Our Gracious Lord Mark), Facebook [rolled out a search](https://www.facebook.com/notes/facebook-engineering/under-the-hood-building-graph-search-beta/10151240856103920) that promised to find relevant information by selecting graph relations, and still live up to the scale of a planet-sized social network. The search engine, named "Unicorn", did just that: It found relations by comparing the relations, called "edges", of the objects, called "nodes", in the Facebook graph, calculated proximities. 
+In 2013 (a.k.a. teh eigth Year of Our Gracious Lord Mark), Facebook [rolled out a search](https://www.facebook.com/notes/facebook-engineering/under-the-hood-building-graph-search-beta/10151240856103920) that promised to find relevant information by selecting graph relations, and still live up to the scale of a planet-sized social network. The search engine, named "Unicorn", did just that: It selected data points that are connected to an object by a relation. 
 
 After collecting all those relational results, Unicorn filtered out the results the inquirer was not allowed to see due to privacy settings for this content. And on top of this, the Facebook engineers built a natural language parser so that users were allowed to query by typing simple command sentences like "women below 30 that live in Boston", or "friends of friends who like NASA". 
 
