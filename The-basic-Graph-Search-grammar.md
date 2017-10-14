@@ -36,6 +36,10 @@ Some types of selectors process a single object as well as a list of them - you 
 
 http://facebook.com/search/77691342723/employees/stories-by/, or even https://facebook.com/search/str/Vodafone/pages-named/employees/stories-by/ works fine, even without a closing /intersect. If you add an /intersect to this query, it won't do any harm though. 
 
+### Yes, SQL knows intersect, union and exclude. Unicorn doesn't. ###
+
+Anything with /exclude does not work. Although a [2013 Unicorn paper](https://research.fb.com/publications/unicorn-a-system-for-searching-the-social-graph/) mentions methods for excluding selected data from the hit set, no commands to do so have been found so far. 
+
 ## Types of object ## 
 
 * users - i.e. the ID for the profile of real persons
@@ -65,11 +69,13 @@ An object identifier may be replaced by a string-based query:
 
 /str/*SEARCH-STRING*/*DATA-TYPE-SELECTOR*/
 
-### Search string ###
+#### Search string ####
 
-Search is not strange
+URLs were originally not allowed to contain characters other than letters and numbers, so the Graph Search used to replace them by hexadecimal shortcodes: %20 for a space character, %28 and %29 for () brackets, %2D for a hyphen, %25 for the percent % sign. This is, for most cases, no longer necessary; Unicorn can resolve 
 
-### Data type selectors ###
+Search is not case-sensitive. Wildcard characters (i.e. Google's emp* to select "emperor" as well as "empress") have not been found yet. 
+
+#### Data type selectors ####
 
 The data type selector depends on the type of data you are looking for: 
 
