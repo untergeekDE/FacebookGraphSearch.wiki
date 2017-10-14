@@ -53,7 +53,7 @@ Fun fact: As a page admin, you can change your page's type from a fan page to a 
 
 ## Identifying objects ##
 
-Objects are identified either by their ID - a unique 64-bit number - or via the string selection method: 
+Objects are identified either by their ID - a unique 64-bit number - or via the [string selection method described below](The-basic-Graph-Search-grammar#selecting-by-name). 
 
 ### Acquiring object IDs ###
 
@@ -93,4 +93,3 @@ The /str method of selecting objects is not perfect, sometimes it messes up inte
 ## The relations between objects ##
 
 Relations may be symmetrical, like a facebook friendship, or asymmetrical, like the relation between employee and employer - /*OBJECT-ID*/employees/ (which selects user profiles), /*OBJECT-ID*/employers (which returns pages). 
-
