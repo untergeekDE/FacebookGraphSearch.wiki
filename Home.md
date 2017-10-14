@@ -10,7 +10,7 @@ This Github project consists of
 
 This is an expanding cache of information. As always with Github, you can download everything, modify it, and push your changes to the repository so I can merge them. Everything is stored in Markup Language files (file extension .md), text files with simple formatting. You can open them with any text editor like Windows' Notepad, even if it cannot display the formatting. [A Markup Language cheat sheet can be found here].  
 
-Information on sources and stuff can be found in the [README.md](../README.md) file. 
+Information on sources and stuff can be found in the [README.md](../blob/master/README.md) file. 
 
 ## Learn about Graph Search ##
 
