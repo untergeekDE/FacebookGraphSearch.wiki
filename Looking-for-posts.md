@@ -27,3 +27,4 @@ These should be identical but they are not:
 * /stories-topic  
 * /stories-live
 * /stories-public
+* /stories-recent
