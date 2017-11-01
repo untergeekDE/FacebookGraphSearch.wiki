@@ -23,14 +23,14 @@ To get into the subject, please read the following chapters:
 
 ## Reference ##
 
-This is supposed to work as a lookup table for URL-based graph searches.
+This is supposed to work as a lookup table for URL-based graph searches. All information is stored as .md (Markdown) text files in the repository root folder, and linked here.  
 
-* **[Looking for people](Looking-for-people)**
-* **[Looking for places](Looking-for-places)**
-* **[Looking for posts](Looking-for-posts)**
-* **[Looking for dates](Looking-for-dates)**
-* **[Looking for groups](Looking-for-groups)**
-* **[Looking for events](Looking-for-events)**
+* **[Looking for people](/blob/master/fgs-people.md)**
+* **[Looking for places](/blob/master/fgs-places.md)**
+* **[Looking for posts](/blob/master/fgs-posts.md)**
+* **[Looking for dates](/blob/master/fgs-dates.md)**
+* **[Looking for groups](/blob/master/fgs-groups.md)**
+* **[Looking for events](../blob/master/fgs-events.md)**
 
 ### Research ###
 
